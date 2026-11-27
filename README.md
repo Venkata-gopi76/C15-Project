@@ -182,7 +182,7 @@ The script prints cross-validation accuracy, a classification report, a confusio
 | Teela Kishore Kumar | |
 | Valiboina Venkata Gopi | [@Venkata-gopi76](https://github.com/Venkata-gopi76) |
 | Tumati Ramakotaiah | |
-| Talluru Lalas Maruthi | [@Maruthi666](https://github.com/Maruthi666) |
+| Lalas Maruthi | [@Maruthi666](https://github.com/Maruthi666) |
 
 **Project guide:** Mr. Y. Suresh, Assistant Professor, Department of Information Technology, VVIT.
 

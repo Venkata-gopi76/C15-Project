@@ -1,0 +1,45 @@
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editor / IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+.ipynb_checkpoints/
+
+# Node.js
+node_modules/
+npm-debug.log*
+
+# Java / C / C++ build output
+*.class
+*.o
+*.obj
+*.exe
+*.out
+build/
+dist/
+target/
+
+# Logs, temp and local config
+*.log
+*.tmp
+*.bak
+.env
+.env.local
+
+# Archives (keep the repo clean)
+*.zip
+*.rar
+*.7z
